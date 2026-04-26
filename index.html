@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Maincraft Landing Page</title>
+        <link rel="icon" href="icon.webp">
+        <style>
+        body{
+            margin: 0%;
+        }
+
+        header{
+            background: linear-gradient(red,orange);
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+    
+        }
+        header h1{
+            transition: 0.3s;
+        }
+        header h1:hover {
+            color: rgb(63, 63, 243);
+            cursor: pointer;
+        }
+        nav ul{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav ul li{
+            position: relative;
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+            padding: 5px 8px;
+        }
+        nav ul li a:hover {
+            background-color: rgb(251, 3, 3);
+            color: blueviolet;
+            border-radius: 5px;
+        }
+        .dropdown{
+            display: none;
+            position: absolute;
+            background-color: rgb(53, 53, 50);
+            top: 30px;
+            min-width: 120px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .dropdown a{
+            display: block;
+            padding: 10px;
+            transition: 0.3s;
+        }
+        .dropdown a:hover {  
+            background-color:orangered ;
+            color: black;
+            border-radius: 5px;
+        }
+        nav ul li:hover .dropdown {
+            display: block;
+        }
+        .dropbox{
+            display: none;
+            position: absolute;
+            background-color: rgb(44, 44, 42);
+            top: 30px;
+            min-width: 120px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .dropbox a{
+            display: block;
+            padding: 10px;
+            transition: 0.5s;
+        }
+        .dropbox a:hover {
+            background-color: orangered;
+            color: black;
+            border-radius: 5px;
+        }
+        nav ul li:hover .dropbox{
+            display: block;
+        }
+        .midbox{
+            background: linear-gradient(blue,violet);
+            text-align: center;
+            text-transform: capitalize;
+            color: white;
+            padding: 80px 20px;
+        }
+        .midbox h1{
+            font-size: 40px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .midbox h3{
+            transition: 0.3s;
+        }
+        .midbox h3:hover{
+            opacity: 0.8s;
+        }
+        .mid{
+            border-radius: 5px;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .mid:hover{
+            background: black;
+            color: white;
+            transform: scale(1.05);
+        }
+        .feature{
+            text-align: center;
+            font-size: 20px;
+            padding: 40px;
+        }
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .card{
+            border-radius: 8px;
+            background-color: rgba(221, 237, 247, 0.66);
+            padding: 20px;
+            margin: 10px;
+            width: 200PX;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .card:hover{
+            transform: translateY(-10px) scale(1.05);
+            background-color:rgba(177, 220, 248, 0.66);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        footer{
+            text-align: center;
+            background: linear-gradient(rgb(85, 79, 79),black);
+            color: white;
+            padding: 20px;
+            font-size: 20px;
+        }
+    </style>
+    </head>
+    <body>
+        <header>
+            <h1>MainCrafts</h1>
+            <nav>
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Services</a>
+                        <div class="dropdown">
+                            <a href="#">web dev</a>
+                            <a href="#">Design</a>
+                            <a href="#">Seo</a>
+                        </div>
+                    </li>
+                    <li><a href="contact.html">contact</a>
+                        <div class="dropbox">
+                            <a href="#">Mob No</a>
+                            <a href="#">Email</a>
+                            <a href="#">linkedin</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <section class="midbox">
+            <h1>build smarter with maincrafts</h1>
+            <h3>simple and reliable landing page</h3>
+            <button class="mid">get started</button>
+        </section>
+        <section class="feature">
+            <h3>Features</h3>
+
+            <div class="container">
+                <div class="card">
+                    <h3>Fast</h3>
+                    <p>High Performance</p>
+                </div>
+                <div class="card">
+                    <h3>Responsive</h3>
+                    <p>Work on all device</p>
+                </div>
+                <div class="card">
+                    <h3>Scalable</h3>
+                    <p>Easy to grow</p>
+                </div>
+                <div class="card">
+                    <h3>Secure</h3>
+                    <p>Safe and protect</p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>© 2025 MainCrafts</p>
+            <p>Privacy | Terms | Contact</p>
+        </footer>
+    </body>
+</html>
